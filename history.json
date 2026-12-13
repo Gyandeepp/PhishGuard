@@ -1,0 +1,72 @@
+[
+    {
+        "url": "https://example.com",
+        "domain": "example.com",
+        "score": 0,
+        "risk": "LOW",
+        "time": "13-12-2026 01:30:53 AM"
+    },
+    {
+        "url": "https://example.com",
+        "domain": "example.com",
+        "score": 0,
+        "risk": "LOW",
+        "time": "13-12-2026 01:45:34 AM"
+    },
+    {
+        "url": "https://example.com",
+        "domain": "example.com",
+        "score": 0,
+        "risk": "LOW",
+        "time": "13-12-2026 01:45:35 AM"
+    },
+    {
+        "url": "https://not a valid url",
+        "domain": "not a valid url",
+        "score": 0,
+        "risk": "LOW",
+        "time": "13-12-2026 01:46:41 AM"
+    },
+    {
+        "url": "https://not a valid url",
+        "domain": "not a valid url",
+        "score": 0,
+        "risk": "LOW",
+        "time": "13-12-2026 01:46:43 AM"
+    },
+    {
+        "url": "https://not a valid url",
+        "domain": "not a valid url",
+        "score": 0,
+        "risk": "LOW",
+        "time": "13-12-2026 01:46:43 AM"
+    },
+    {
+        "url": "https://pat.com",
+        "domain": "pat.com",
+        "score": 0,
+        "risk": "LOW",
+        "time": "13-12-2026 01:58:25 AM"
+    },
+    {
+        "url": "https://example.com",
+        "domain": "example.com",
+        "score": 0,
+        "risk": "LOW",
+        "time": "13-12-2026 02:06:06 AM"
+    },
+    {
+        "url": "http://google.com.cust",
+        "domain": "google.com.cust",
+        "score": 10,
+        "risk": "LOW",
+        "time": "13-12-2026 09:51:32 AM"
+    },
+    {
+        "url": "http://google.com.cust",
+        "domain": "google.com.cust",
+        "score": 10,
+        "risk": "LOW",
+        "time": "13-12-2026 10:02:35 AM"
+    }
+]
